@@ -1,0 +1,5 @@
+{
+  "name": "E-Absensi SMKN 7 Demak",
+  "description": "Sistem Informasi Absensi Siswa dan Karyawan SMKN 7 Demak. Terintegrasi dengan Supabase.",
+  "requestFramePermissions": []
+}
